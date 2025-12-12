@@ -1,0 +1,17 @@
+{
+  "name": "gene-collector",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cheerio": "^1.1.2",
+    "csv-writer": "^1.6.0",
+    "fs": "^0.0.1-security",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.33.0",
+    "xlsx": "^0.18.5"
+  }
+}
